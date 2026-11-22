@@ -82,7 +82,7 @@
 {
 "class": "DepictionTableTextView",
 "title": "Phiên bản",
-"text": "1.1.0"
+"text": "1.2.0"
 },
 {
 "class": "DepictionTableTextView",
@@ -92,12 +92,12 @@
 {
 "class": "DepictionTableTextView",
 "title": "Ngày cập nhật",
-"text": "26/10/2026"
+"text": "22/11/2026"
 },
 {
 "class": "DepictionTableTextView",
 "title": "Tương thích",
-"text": "iOS 16.0 - 18.x"
+"text": "iOS 15.x - 18.x"
 },
 {
 "class": "DepictionSpacerView",
@@ -158,6 +158,14 @@
 "tabname": "Nhật Ký Cập Nhật",
 "class": "DepictionStackView",
 "views": [
+{
+"markdown": "### Phiên bản 1.2.0\n- Thêm màu gradient theo hình dạng và kích thước đồng hồ đai của LiquidGlass.\n- Cải thiện cập nhật màu khi thay đổi cài đặt.\n- Sửa lỗi gradient không hiện khi tắt hiệu ứng chuyển màu",
+"useSpacing": true,
+"class": "DepictionMarkdownView"
+},
+{
+"class": "DepictionSeparatorView"
+},
 {
 "markdown": "### Phiên bản 1.1.0\n- Thêm gradient chuyển động và tuỳ chỉnh chu kỳ\n- Thêm tuỳ chỉnh độ dày nét\n- Hỗ trợ iOS 17 trở lên, tương thích Relaxin",
 "useSpacing": true,

@@ -1924,6 +1924,45 @@ Icon: https://k37ios.pages.dev/assets/PrismClock.png
 Name: PrismClock
 Sileodepiction: https://k37ios.pages.dev/info/sileodepictions/PrismClock.json
 
+Package: com.kitsudo.prismclock
+Version: 1.2.0
+Architecture: iphoneos-arm64e
+Maintainer: Kitsudo
+Installed-Size: 468
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.kitsudo.prismclock_1.2.0_iphoneos-arm64e.deb
+Size: 58980
+MD5sum: 12feaeff6e1eac65234fa1b5d94bc1a4
+SHA1: f244c5317bd02a37501809bb1a14e878ff89bbf8
+SHA256: 8129e55b24399264d0aa5530ffc9e6dfde3bef6f137ccbf3bca29c5a42fcc25b
+Section: Tweaks
+Description: Hiệu ứng màu gradient cho đồng hồ/ngày Màn hình khóa; cầu nối biểu tượng LiquidGlss
+Author: Kitsudo
+Depiction: https://k37ios.pages.dev/info/depictions/PrismClock.html
+Icon: https://k37ios.pages.dev/assets/PrismClock.png
+Name: PrismClock
+Sileodepiction: https://k37ios.pages.dev/info/sileodepictions/PrismClock.json
+
+Package: com.kitsudo.prismclock
+Version: 1.2.0
+Architecture: iphoneos-arm64
+Maintainer: Kitsudo
+Installed-Size: 468
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.kitsudo.prismclock_1.2.0_iphoneos-arm64.deb
+Size: 60248
+MD5sum: 5d47e9456248dd6f64e4bf63f02c5771
+SHA1: d1cc44d91b2e7498e8d664afb471ee195bb76658
+SHA256: 9c16af04ef23e1d3598e63d57600c718952ee099efd343176dea142a75588c42
+Section: Tweaks
+Description: Hiệu ứng màu gradient cho đồng hồ/ngày Màn hình khóa; cầu nối biểu tượng LiquidGlss
+Author: Kitsudo
+Depiction: https://k37ios.pages.dev/info/depictions/PrismClock.html
+Icon: https://k37ios.pages.dev/assets/PrismClock.png
+Name: PrismClock
+Sileodepiction: https://k37ios.pages.dev/info/sileodepictions/PrismClock.json
+
 Package: com.kitsudo.tiktokautoswipe
 Version: 1.0.0
 Architecture: iphoneos-arm64e
