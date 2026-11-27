@@ -160,45 +160,6 @@ Icon: https://k37ios.pages.dev/assets/ClockTimeFont.png
 Name: ClockTimeFont
 Sileodepiction: https://k37ios.pages.dev/info/sileodepictions/ClockTimeFont.json
 
-Package: com.k37.kinewall
-Version: 1.0.2
-Architecture: iphoneos-arm64
-Maintainer: K37 Repo
-Installed-Size: 524
-Depends: mobilesubstrate, firmware (>= 16.0), oldabi-stub
-Filename: ./debs/com.k37.kinewall_1.0.2_iphoneos-arm64.deb
-Size: 73196
-MD5sum: 79d5298497d465a25e4e0a6f57d2a581
-SHA1: da562cf06927edf5dffa3f915a1e5ff77f4fa9ba
-SHA256: 318a8be590df5abc6267974bb1aa9289c72f2d9531ddeb70cc2badc48d7b3c6a
-Section: Applications
-Description: Ứng dụng chọn nền video màn hình khoá và màn hình chính, Chỉ hỗ trợ iOS 16+
-Author: Kitsudo
-Depiction: https://k37ios.pages.dev/info/depictions/KineWall.html
-Icon: https://k37ios.pages.dev/assets/KineWall.png
-Name: KineWall
-Sileodepiction: https://k37ios.pages.dev/info/sileodepictions/KineWall.json
-
-Package: com.k37.kinewall
-Version: 1.0.2
-Architecture: iphoneos-arm64e
-Maintainer: K37 Repo
-Installed-Size: 524
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate, firmware (>= 16.0), oldabi-stub
-Filename: ./debs/com.k37.kinewall_1.0.2_iphoneos-arm64e.deb
-Size: 92136
-MD5sum: b808fcd4d1420ef5456d3547749c819d
-SHA1: 3302a41965743a84f5e05828291063130c74cec7
-SHA256: 9da86f90cfe8c5178161fd69939a75f573d16a446682b8be664ebe12fcc29fe2
-Section: Applications
-Description: Ứng dụng chọn nền video màn hình khoá và màn hình chính, Chỉ hỗ trợ iOS 16+
-Author: Kitsudo
-Depiction: https://k37ios.pages.dev/info/depictions/KineWall.html
-Icon: https://k37ios.pages.dev/assets/KineWall.png
-Name: KineWall
-Sileodepiction: https://k37ios.pages.dev/info/sileodepictions/KineWall.json
-
 Package: com.k37.lunartimebar
 Version: 1.4
 Architecture: iphoneos-arm64
