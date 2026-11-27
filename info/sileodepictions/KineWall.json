@@ -1,7 +1,7 @@
 {
 "minVersion": "0.1",
 "headerImage": "https://k37ios.pages.dev/banner/banner.png",
-"tintColor": "#6A5ACD",
+"tintColor": "#a8bcf7",
 "class": "DepictionTabView",
 "tabs": [
 {
@@ -101,7 +101,7 @@
 {
 "class": "DepictionTableTextView",
 "title": "Kích thước",
-"text": "493,1 KB"
+"text": "610 KB"
 },
 {
 "class": "DepictionTableTextView",
