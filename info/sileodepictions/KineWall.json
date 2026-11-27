@@ -14,7 +14,7 @@
 },
 {
 "class": "DepictionButtonView",
-"text": "Tham gia nhóm chat Telegram",
+"text": "Tham gia nhóm K37•JTISVN",
 "action": "https://t.me/jtisvietnamrepo",
 "openExternal": true
 },
@@ -23,7 +23,7 @@
 "spacing": 16
 },
 {
-"markdown": "## KineWall\nỨng dụng cho phép bạn cài đặt Video làm hình nền cho Màn hình khóa và Màn hình chính một cách dễ dàng.\n\n**Lưu ý:** Chỉ hoạt động trên thiết bị chip A12 trở lên chạy iOS 16 trở lên.\n\n**Tính năng:**\n- Tùy chọn video riêng biệt cho màn hình khóa và màn hình chính.\n- Hỗ trợ bật/tắt âm thanh của video.\n- Thanh trượt điều chỉnh mức âm lượng video.\n- Hẹn giờ đổi video tự động theo ý muốn.\n\n*Yêu cầu cài gói **oldabi-stub** (Rootless) và **oldabi** (Roothide) trước khi cài đặt tweak này.*",
+"markdown": "## KineWall\nỨng dụng cho phép bạn cài đặt Video làm hình nền cho Màn hình khóa và Màn hình chính một cách dễ dàng.\n\\nChỉ hoạt động trên thiết bị chạy iOS 15 trở lên.\n\n**Tính năng:**\n- Tùy chọn video riêng biệt cho màn hình khóa và màn hình chính.\n- Hỗ trợ bật/tắt âm thanh của video.\n- Thanh trượt điều chỉnh mức âm lượng video.\n- Hẹn giờ đổi video tự động theo ý muốn.",
 "useSpacing": true,
 "class": "DepictionMarkdownView"
 },
@@ -86,7 +86,7 @@
 {
 "class": "DepictionTableTextView",
 "title": "Phiên bản",
-"text": "1.0.1"
+"text": "1.0.5"
 },
 {
 "class": "DepictionTableTextView",
@@ -96,7 +96,7 @@
 {
 "class": "DepictionTableTextView",
 "title": "Ngày cập nhật",
-"text": "14/01/2026"
+"text": "26/11/2026"
 },
 {
 "class": "DepictionTableTextView",
@@ -106,7 +106,7 @@
 {
 "class": "DepictionTableTextView",
 "title": "Tương thích",
-"text": "iOS 16.0 - 16.6.1"
+"text": "iOS 15.x - 17.x"
 },
 {
 "class": "DepictionSpacerView",
@@ -168,7 +168,31 @@
 "class": "DepictionStackView",
 "views": [
 {
-"markdown": "#### Phiên bản: 1.0.1\n- Thêm chức năng hẹn giờ đổi video tự động.\n- Sửa lỗi mất tiếng trên iOS 16.5.1-16.6.1 (Nathanir & Bootstrap).",
+"markdown": "#### Phiên bản: 1.0.5\n- Thêm hỗ trợ cho iOS 17 trở lên\n- Thêm tuỳ chọn video tù Tệp (Hỗ trợ đi định dạng MP4, MOV và M4V).\n- Thêm xử lý hẹn giờ đổi video khi thiết bị đang ngủ, bổ sung bảng chọn giờ trục quan.\n- Cải thiện phát video đồng thời với nhạc từ ứng dụng khác.\n- Khắc phục lỗi xung đột âm thanh vả gián đoạn nhạc\n- Làm mới thay đổi giao điện cài đặt.",
+"useSpacing": true,
+"class": "DepictionMarkdownView"
+},
+{
+"class": "DepictionSeparatorView"
+},
+{
+"markdown": "#### Phiên bản: 1.0.4\n- Thêm hỗ trở iOS 15\n- Sửa lỗi đã biết.",
+"useSpacing": true,
+"class": "DepictionMarkdownView"
+},
+{
+"class": "DepictionSeparatorView"
+},
+{
+"markdown": "#### Phiên bản: 1.0.3\n- Loại bỏ goi phụ thuộc.",
+"useSpacing": true,
+"class": "DepictionMarkdownView"
+},
+{
+"class": "DepictionSeparatorView"
+},
+{
+"markdown": "#### Phiên bản: 1.0.2\n- Thêm chức năng hẹn giờ đổi video tự động.\n- Sửa lỗi mất tiếng trên iOS 16.5.1-16.6.1 (Nathanir & Bootstrap).",
 "useSpacing": true,
 "class": "DepictionMarkdownView"
 },
