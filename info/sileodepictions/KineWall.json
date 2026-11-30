@@ -86,7 +86,7 @@
 {
 "class": "DepictionTableTextView",
 "title": "Phiên bản",
-"text": "1.0.5"
+"text": "1.1.0"
 },
 {
 "class": "DepictionTableTextView",
@@ -96,7 +96,7 @@
 {
 "class": "DepictionTableTextView",
 "title": "Ngày cập nhật",
-"text": "26/11/2026"
+"text": "30/11/2026"
 },
 {
 "class": "DepictionTableTextView",
@@ -167,6 +167,14 @@
 "tabname": "Nhật Ký Cập Nhật",
 "class": "DepictionStackView",
 "views": [
+{
+"markdown": "#### Phiên bản: 1.1.0\n- Sửa lỗi âm thanh video trộn lẫn video nhạc (Auto tắt âm video khi nghe nhạc từ ứng dụn khâc).\n- Sửa lỗi video không hoạt động trên một sô thiết bị iOS 17-18.",
+"useSpacing": true,
+"class": "DepictionMarkdownView"
+},
+{
+"class": "DepictionSeparatorView"
+},
 {
 "markdown": "#### Phiên bản: 1.0.5\n- Thêm hỗ trợ cho iOS 17 trở lên\n- Thêm tuỳ chọn video tù Tệp (Hỗ trợ đi định dạng MP4, MOV và M4V).\n- Thêm xử lý hẹn giờ đổi video khi thiết bị đang ngủ, bổ sung bảng chọn giờ trục quan.\n- Cải thiện phát video đồng thời với nhạc từ ứng dụng khác.\n- Khắc phục lỗi xung đột âm thanh vả gián đoạn nhạc\n- Làm mới thay đổi giao điện cài đặt.",
 "useSpacing": true,

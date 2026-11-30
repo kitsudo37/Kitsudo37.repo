@@ -482,37 +482,37 @@ Name: ChromaFlow
 Sileodepiction: https://k37ios.pages.dev/info/sileodepictions/ChromaFlow.json
 
 Package: com.kitsudo.kinewall
-Version: 1.0.5
-Architecture: iphoneos-arm64
+Version: 1.1.0
+Architecture: iphoneos-arm64e
 Maintainer: Kitsudo
 Installed-Size: 592
+Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: ./debs/com.kitsudo.kinewall_1.0.5_iphoneos-arm64.deb
-Size: 86280
-MD5sum: 4e2debe62d97e187186b2bebac0a7ef6
-SHA1: b9883abb0ccf2ecfef85ce86ea26e8c02658d7aa
-SHA256: 7bfd9b384a1395e7e2e6c98860c1835c52487bb548aa77a91bff064b52002b7f
+Filename: ./debs/com.kitsudo.kinewall_1.1.0_iphoneos-arm64e.deb
+Size: 87992
+MD5sum: 78c5ea7baa69ed5a731ed76b8e1ee444
+SHA1: 29c46c8ac339c2ca3f44a04368e8af4e2c698e63
+SHA256: 72e991c6ef5e07449619a1e9d3e246b2aab50d8854bb9796e759f7d62a66dea4
 Section: Applications
 Homepage: https://k37ios.pages.dev
 Description: Nền video cho màn hình khoá và màn hình chính, Hỗ trợ iOS 15+
 Author: Kitsudo
 Depiction: https://k37ios.pages.dev/info/depictions/KineWall.html
 Icon: https://k37ios.pages.dev/assets/KineWall.png
-Name: KineWall
+Name: KineWall (Roothide)
 Sileodepiction: https://k37ios.pages.dev/info/sileodepictions/KineWall.json
 
 Package: com.kitsudo.kinewall
-Version: 1.0.5
-Architecture: iphoneos-arm64e
+Version: 1.1.0
+Architecture: iphoneos-arm64
 Maintainer: Kitsudo
 Installed-Size: 592
-Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: ./debs/com.kitsudo.kinewall_1.0.5_iphoneos-arm64e.deb
-Size: 83764
-MD5sum: 647c51c051542207ff8ae0fcac5a2618
-SHA1: f7ae74417467dd1623cd404f3b3dc8a3526c0dab
-SHA256: 92a6e2f11b81672315ae79fdb03fec8ba40a1a2b87363195ef62950275d1465d
+Filename: ./debs/com.kitsudo.kinewall_1.1.0_iphoneos-arm64.deb
+Size: 90572
+MD5sum: f7d2b09c82bda18c945f358a692c66fe
+SHA1: 292eda96582daae7ec67def926dafbe952563777
+SHA256: 19e2406aabb3f312da3398d053c6c1fc5196de2da808e153ef0d03d35a20aaa4
 Section: Applications
 Homepage: https://k37ios.pages.dev
 Description: Nền video cho màn hình khoá và màn hình chính, Hỗ trợ iOS 15+
