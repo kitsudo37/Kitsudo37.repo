@@ -23,7 +23,7 @@
 "spacing": 16
 },
 {
-"markdown": "## ClockTimeFont\nTuỳ chỉnh phông chữ đồng hồ trên màn hình khoá của bạn.\n- Hướng dẫn cài đặt:\n- Chuẩn bị sẵn tệp phông chữ (hỗ trợ định dạng .ttf, .ttc, .otf, .otc).\n• Tải về từ ứng dụng Tệp chọn phông chữ trong cài đặt tweak.\n- Phông chữ ngay lập tức tự động áp dụng.\n- Có thể tuỳ chỉnh kích thước phông chữ theo ý muốn.\n- Lưu ý: Đối với các thiết bị chạy chip A12 trở lên vui lòng tải gói Legacy arm64 Support trước khi cài đặt tweak này.",
+"markdown": "## ClockTimeFont\nTuỳ chỉnh phông chữ đồng hồ và ngày tháng trên màn hình khoá của bạn.\n- **Tính năng nổi bật:**\n\n- **Kho phông chữ & Nhập tệp:** Tích hợp sẵn 50 phông chữ độc đáo, hỗ trợ nhập phông chữ TTF, OTF và TTC từ Tệp, xem trước trực quan trước khi áp dụng và quản lý/xóa phông chữ dễ dàng.\n- **Tùy chỉnh riêng biệt & Màu gốc:** Chọn phông chữ riêng cho đồng hồ và ngày tháng, hỗ trợ hiển thị màu sắc gốc của phông chữ màu.\n- **Kích thước, Độ mờ & Vị trí:** Điều chỉnh kích thước đồng hồ lên đến 130 pt và ngày tháng lên đến 50 pt, độ mờ từ 0 - 100%, đổi vị trí trên/dưới hoặc căn chỉnh trái, giữa, phải.\n- **Hiển thị & Ẩn thành phần:** Hiển thị giây trên đồng hồ, ẩn đồng hồ hoặc ngày tháng, ẩn biểu tượng ổ khóa, nút camera và đèn pin.",
 "useSpacing": true,
 "class": "DepictionMarkdownView"
 },
@@ -78,7 +78,7 @@
 {
 "class": "DepictionTableTextView",
 "title": "Phiên bản",
-"text": "1.0.0+debug"
+"text": "1.3.0"
 },
 {
 "class": "DepictionTableTextView",
@@ -87,13 +87,13 @@
 },
 {
 "class": "DepictionTableTextView",
-"title": "Ngày tải lên",
+"title": "Ngày cập nhật",
 "text": "18/01/2026"
 },
 {
 "class": "DepictionTableTextView",
 "title": "Kích thước",
-"text": "1,5 MB"
+"text": "841 KB"
 },
 {
 "class": "DepictionTableTextView",
@@ -159,6 +159,14 @@
 "tabname": "Nhật Ký Cập Nhật",
 "class": "DepictionStackView",
 "views": [
+{
+"markdown": "#### Phiên bản: 1.3.0\n- Thêm tuỳ chỉnh độn mờ đồng hồ và ngày tháng\n- Thêm tuỳ chỉnh vị trí và cỡ chữ\n- Thêm hiển thị màu gốc của font\n- Thêm hiển thị xem trước vả giây đồng hồ\n- Thay đổi giao diện cài đặt",
+"useSpacing": true,
+"class": "DepictionMarkdownView"
+},
+{
+"class": "DepictionSeparatorView"
+},
 {
 "markdown": "#### Phiên bản: 1.0.0+debug\n- Phát hành lần đầu.\n- Hỗ trợ Rootless & Roothide Jailbreak.",
 "useSpacing": true,

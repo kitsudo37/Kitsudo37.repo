@@ -121,45 +121,6 @@ Icon: https://k37ios.pages.dev/assets/Axon.png
 Name: Axon
 Sileodepiction: https://k37ios.pages.dev/info/sileodepictions/Axon.json
 
-Package: com.k37.clocktimefont
-Version: 1.0.0+debug
-Architecture: iphoneos-arm64
-Maintainer: K37 Repo
-Installed-Size: 1640
-Depends: mobilesubstrate, firmware (>= 15.0), oldabi-stub
-Filename: ./debs/com.k37.clocktimefont_1.0.0+debug_iphoneos-arm64.deb
-Size: 403908
-MD5sum: 64cd1094cbd0aecdbc58b099a769420e
-SHA1: b251a363ab4a1faa4937150e8648aad607c5df4d
-SHA256: a0b87fa95e598960959b1534b21d2aee929ac71d3d5b2a6c69f33c6f3f2d6021
-Section: Tweaks
-Description: Tuỳ chỉnh phông chữ đồng hồ màn hình khoá.
-Author: Kitsudo
-Depiction: https://k37ios.pages.dev/info/depictions/ClockTimeFont.html
-Icon: https://k37ios.pages.dev/assets/ClockTimeFont.png
-Name: ClockTimeFont
-Sileodepiction: https://k37ios.pages.dev/info/sileodepictions/ClockTimeFont.json
-
-Package: com.k37.clocktimefont
-Version: 1.0.0+debug
-Architecture: iphoneos-arm64e
-Maintainer: K37 Repo
-Installed-Size: 1640
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate, firmware (>= 15.0), oldabi-stub
-Filename: ./debs/com.k37.clocktimefont_1.0.0+debug_iphoneos-arm64e.deb
-Size: 508690
-MD5sum: 8e82cce7d69599710f029aafe0d1747f
-SHA1: 57aa4410a68ae619c9dd89fb0f7c308469bc3ddf
-SHA256: c466c23a60a728b41b9c310d6426bf3600dd4e94ce29ee762c603c7720882ae1
-Section: Tweaks
-Description: Tuỳ chỉnh phông chữ đồng hồ màn hình khoá.
-Author: Kitsudo
-Depiction: https://k37ios.pages.dev/info/depictions/ClockTimeFont.html
-Icon: https://k37ios.pages.dev/assets/ClockTimeFont.png
-Name: ClockTimeFont
-Sileodepiction: https://k37ios.pages.dev/info/sileodepictions/ClockTimeFont.json
-
 Package: com.k37.lunartimebar
 Version: 1.4
 Architecture: iphoneos-arm64
@@ -481,6 +442,51 @@ Icon: https://k37ios.pages.dev/assets/ChromaFlow.png
 Name: ChromaFlow
 Sileodepiction: https://k37ios.pages.dev/info/sileodepictions/ChromaFlow.json
 
+Package: com.kitsudo.clocktimefont
+Version: 1.3.0
+Architecture: iphoneos-arm64e
+Maintainer: Kitsudo
+Installed-Size: 5564
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.kitsudo.nexus16
+Replaces: com.kitsudo.nexus16
+Filename: ./debs/com.kitsudo.clocktimefont_1.3.0_iphoneos-arm64e.deb
+Size: 992972
+MD5sum: 564f00e7ed17a744c8c5c9d7e3ee1f27
+SHA1: 1705db4e1fc6041f1dc6b0407d73e1f5ac0b7e61
+SHA256: 1e40a23c80fd667aebc77fcff23623690ef4bb609eb530f31664c1650c70fa83
+Section: Tweaks
+Homepage: https://k37ios.pages.dev
+Description: Tùy chỉnh phông chữ, đồng hồ, ngày tháng, bố cục và biểu tượng màu gốc (native color glyphs) trên Màn hình khóa cho iOS 15 trở lên.
+Author: Kitsudo
+Depiction: https://k37ios.pages.dev/info/depictions/ClockTimeFont.html
+Icon: https://k37ios.pages.dev/assets/ClockTimeFont.png
+Name: ClockTimeFont
+Sileodepiction: https://k37ios.pages.dev/info/sileodepictions/ClockTimeFont.json
+
+Package: com.kitsudo.clocktimefont
+Version: 1.3.0
+Architecture: iphoneos-arm64
+Maintainer: Kitsudo
+Installed-Size: 5564
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.kitsudo.nexus16
+Replaces: com.kitsudo.nexus16
+Filename: ./debs/com.kitsudo.clocktimefont_1.3.0_iphoneos-arm64.deb
+Size: 994066
+MD5sum: a96e139a6f5ad87d7509f66eb4de642d
+SHA1: 563f23f0fbcaefe33982c80bc511c331ec66bc61
+SHA256: f54ffa078da4ec6c9ba3322d90151d50eb47e930f98c09278999efdf3ce047f4
+Section: Tweaks
+Homepage: https://k37ios.pages.dev
+Description: Tùy chỉnh phông chữ, đồng hồ, ngày tháng, bố cục và biểu tượng màu gốc (native color glyphs) trên Màn hình khóa cho iOS 15 trở lên.
+Author: Kitsudo
+Depiction: https://k37ios.pages.dev/info/depictions/ClockTimeFont.html
+Icon: https://k37ios.pages.dev/assets/ClockTimeFont.png
+Name: ClockTimeFont
+Sileodepiction: https://k37ios.pages.dev/info/sileodepictions/ClockTimeFont.json
+
 Package: com.kitsudo.kinewall
 Version: 1.1.0
 Architecture: iphoneos-arm64e
@@ -489,17 +495,17 @@ Installed-Size: 592
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate, firmware (>= 15.0)
 Filename: ./debs/com.kitsudo.kinewall_1.1.0_iphoneos-arm64e.deb
-Size: 87992
-MD5sum: 78c5ea7baa69ed5a731ed76b8e1ee444
-SHA1: 29c46c8ac339c2ca3f44a04368e8af4e2c698e63
-SHA256: 72e991c6ef5e07449619a1e9d3e246b2aab50d8854bb9796e759f7d62a66dea4
+Size: 88084
+MD5sum: b4b55f0f83a3f86192e318c751b75785
+SHA1: bc6a4bb715539969420e490c3a71364c841cace5
+SHA256: 4bf800ac0dd664f676613bf04f11c22ae68e1d542e26d41ea93031c7463ca065
 Section: Applications
 Homepage: https://k37ios.pages.dev
 Description: Nền video cho màn hình khoá và màn hình chính, Hỗ trợ iOS 15+
 Author: Kitsudo
 Depiction: https://k37ios.pages.dev/info/depictions/KineWall.html
 Icon: https://k37ios.pages.dev/assets/KineWall.png
-Name: KineWall (Roothide)
+Name: KineWall
 Sileodepiction: https://k37ios.pages.dev/info/sileodepictions/KineWall.json
 
 Package: com.kitsudo.kinewall
