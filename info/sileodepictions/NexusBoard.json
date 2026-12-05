@@ -147,7 +147,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "01/11/2026",
+"text": "05/12/2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -165,7 +165,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "7.1",
+"text": "7.1-1",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -178,7 +178,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "22.8 MB",
+"text": "4.0 MB",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -191,7 +191,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "14.0 - 17.7,10",
+"text": "14.0 - 18.x",
 "fontWeight": "semibold",
 "fontSize": 17,
 "usePadding": false
@@ -218,13 +218,25 @@
 "tabname":"Nhật ký cập nhật",
 "views":[
 {
-"markdown": "#### Phiên bản 7.1\n- Sửa lỗi một số tính năng không hoạt động trên iOS 17+ ở bản trước.\n- Cải thiện tính năng nhóm thông báo Màn hình khóa.\n- Thêm tùy chọn màu huy hiệu nhóm thông báo.\n- Thêm tùy chỉnh khoảng cách biểu tượng thông báo.\n- Thêm mở rộng nội dung thông báo.\n- Thêm tùy chọn vị trí cho sắp xếp danh mục cài đặt.\n- Sửa lỗi đổ bóng biểu tượng theo Dock iPad.\n- Thêm số lượng ứng dụng gần đây trong Dock iPad.\n- Thêm hiển thị phím tắt đèn pin & camera Màn hình khóa trên máy nút home khi fake cử chỉ iPhone X.",
-"useSpacing": true,
-"class": "DepictionMarkdownView"
+"class": "DepictionMarkdownView",
+"markdown": "### Phiên bản 7.1-1\n- Thêm tìm kiếm cuộc gọi gần đây trên iOS 15 - 17 và bảng chọn SIM có ảnh riêng trong ứng dụng Điện thoại\n- Thêm hỗ trợ phông chữ màu cho đồng hồ và ngày tháng trên Màn hình khóa và Trung tâm thông báo\n- Thêm hiệu ứng thanh trượt nảy kiểu iOS 17 cho iOS 16 trên Trung tâm điều khiển\n- Thêm bìa album xoay, nốt nhạc bay, hiệu ứng 7 màu và tùy chỉnh viền Media trên Màn hình khóa\n- Thêm hiệu ứng app bo tròn, thu nhỏ vào giữa đảo DynamicSeth khi vuốt về Màn hình chính\n- Mở rộng tính năng xóa vĩnh viễn trong Ảnh cho iOS 17 - 18.6\n- Sửa lỗi viền mô-đun và Uptime trong Trung tâm điều khiển khi dùng chung tweak ControlCenter18\n- Sửa lỗi Dock hai hàng và lỗi vào Safe Mode khi tăng số app gần đây trong Dock iPad\n- Cải thiện màu công tắc, bàn phím OLED chạy trên mọi app và sửa lỗi văng Cài đặt khi mở bộ chọn màu.",
+"useSpacing": true
 },
 {
-"markdown": "#### Phiên bản 7.0 thử nghiệm\n- Sửa lỗi ghi đè 2 uptime trên Trung tâm điều khiển.\n- Sửa lỗi thêm ảnh/video nền Trung tâm điều khiển để tương thích chung với ControlCenter18.\n- Sửa lỗi crash SpringBoard trên một số thiết bị.\n- Thêm hiển thị dung lượng tối đa và chu kỳ sạc trong mục Tình trạng pin.\n- Thêm tùy chỉnh vị trí lên xuống cho đồng hồ và ngày tháng trên Màn hình khóa.\n- Thêm tùy chỉnh 3 danh mục sắp xếp trong cài đặt.\n- Thêm thay đổi biểu tượng danh mục Tweaks ở trang chỉnh cài đặt.\n- Thêm hỗ trợ trên iOS 17 trở lên với Dopamine 3 và Relaxin.",
-"useSpacing": true,
+"class": "DepictionSeparatorView"
+},
+{
+"class": "DepictionMarkdownView",
+"markdown": "### Phiên bản 7.1\n- Sửa lỗi một số tính năng không hoạt động trên iOS 17+ ở phiên bản trước\n- Cải thiện tính năng nhóm thông báo Màn hình khóa\n- Thêm tùy chọn màu huy hiệu nhóm thông báo\n- Thêm tùy chỉnh khoảng cách biểu tượng thông báo\n- Thêm mở rộng nội dung thông báo\n- Thêm tùy chọn vị trí cho sắp xếp danh mục cài đặt\n- Sửa lỗi đổ bóng biểu tượng theo Dock iPad\n- Thêm số lượng ứng dụng gần đây trong Dock iPad\n- Thêm hiển thị phím tắt đèn pin & camera Màn hình khóa trên máy nút Home khi giả lập cử chỉ iPhone X.",
+"useSpacing": true
+},
+{
+"class": "DepictionSeparatorView"
+},
+{
+"class": "DepictionMarkdownView",
+"markdown": "### Phiên bản 7.0 (thử nghiệm)\n- Sửa lỗi ghi đè 2 uptime trên Trung tâm điều khiển\n- Sửa lỗi thêm ảnh/video nền Trung tâm điều khiển để tương thích chung với ControlCenter18\n- Sửa lỗi crash SpringBoard trên một số thiết bị\n- Thêm hiển thị dung lượng tối đa và chu kỳ sạc trong mục Tình trạng pin\n- Thêm tùy chỉnh vị trí lên xuống cho đồng hồ và ngày tháng trên Màn hình khóa\n- Thêm tùy chỉnh 3 danh mục sắp xếp trong cài đặt\n- Thêm thay đổi biểu tượng danh mục Tweaks ở trang chỉnh cài đặt\n- Thêm hỗ trợ trên iOS 17 trở lên với Dopamine 3 và Relaxin.",
+"useSpacing": true
 "class": "DepictionMarkdownView"
 },
 {

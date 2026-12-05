@@ -86,7 +86,7 @@
 {
 "class": "DepictionTableTextView",
 "title": "Phiên bản",
-"text": "1.1.0"
+"text": "1.1.1"
 },
 {
 "class": "DepictionTableTextView",
@@ -96,7 +96,7 @@
 {
 "class": "DepictionTableTextView",
 "title": "Ngày cập nhật",
-"text": "30/11/2026"
+"text": "04/12/2026"
 },
 {
 "class": "DepictionTableTextView",
@@ -167,6 +167,14 @@
 "tabname": "Nhật Ký Cập Nhật",
 "class": "DepictionStackView",
 "views": [
+{
+"markdown": "#### Phiên bản 1.1.1\n- Thêm tùy chọn tạm tắt video khi thiết bị đang ở Chế độ Nguồn điện Thấp.\n- Thêm tùy chọn phát âm thanh video ngay cả khi thiết bị đang ở Chế độ Im lặng.\n- Thêm hiển thị hiệu ứng video chuyển cảnh sang giao diện nhập mật khẩu trên Màn hình khóa.\n- Sửa lỗi độ trễ và tối ưu hóa video khi khóa máy trong thời gian dài rồi mở lại.",
+"useSpacing": true,
+"class": "DepictionMarkdownView"
+},
+{
+"class": "DepictionSeparatorView"
+},
 {
 "markdown": "#### Phiên bản: 1.1.0\n- Sửa lỗi âm thanh video trộn lẫn video nhạc (Auto tắt âm video khi nghe nhạc từ ứng dụn khâc).\n- Sửa lỗi video không hoạt động trên một sô thiết bị iOS 17-18.",
 "useSpacing": true,
