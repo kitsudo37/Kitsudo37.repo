@@ -219,7 +219,7 @@
 "views":[
 {
 "class": "DepictionMarkdownView",
-"markdown": "### Phiên bản 7.1-2\n- Thêm tùy chỉnh độ dài Home Bar theo 5 mức, chuyển màu động, viền sao chổi, 13 bảng màu, 5 hướng chuyển và tùy chỉnh tốc độ hiệu ứng.\n- Thêm màu nhấn và danh sách đen theo ứng dụng. Cải thiện màu nút, thanh trượt, popup, Wi-Fi/Bluetooth và pin đang sạc.\n- Thêm mô-đun Chuông/Im lặng trong Trung tâm điều khiển. Khôi phục đúng vị trí mô-đun và sửa lỗi mất Tập trung khi dùng ControlCenter18.\n- Thêm tùy chọn lưu video Safari vào Tệp hoặc Ảnh. Cải thiện nhận diện nguồn, tải HLS, ghép hình tiếng và tiếp tục tải khi quay lại Safari.\n- Thêm kiểu rung cuộc gọi và sửa màu tên trong tab Gần đây. Màu cuộc gọi đến, đi và nhỡ được ưu tiên khi bật chung màu nhấn.\n- Thêm bảng chào mừng, nhật ký phiên bản và Nhật ký lỗi với sao chép, chia sẻ, xóa từng nhóm.",
+"markdown": "### Phiên bản 7.1-2\n- Thêm tùy chỉnh độ dài Home Bar theo 5 mức, chuyển màu động, viền sao chổi, 13 bảng màu, 5 hướng chuyển và tùy chỉnh tốc độ hiệu ứng.\n- Thêm màu nhấn và danh sách đen theo ứng dụng. Cải thiện màu nút, thanh trượt, popup, Wi-Fi/Bluetooth và pin đang sạc.\n- Thêm mô-đun Chuông/Im lặng trong Trung tâm điều khiển. Khôi phục đúng vị trí mô-đun và sửa lỗi mất Tập trung khi dùng ControlCenter18.\n- Thêm tùy chọn lưu video Safari vào Tệp hoặc Ảnh. Cải thiện nhận diện nguồn, tải HLS, ghép hình tiếng và tiếp tục tải khi quay lại Safari.\n- Thêm tùy chỉnh thanh công cụ Safari. Cho phép chọn, ẩn và sắp xếp tối đa 7 nút.\n- Thêm Tab kiểu iPad trong Safari trên iPhone, với hàng tab dưới thanh địa chỉ, có biểu tượng trang và nút đóng.\n- Thêm kiểu rung cuộc gọi và sửa màu tên trong tab Gần đây. Màu cuộc gọi đến, đi và nhỡ được ưu tiên khi bật chung màu nhấn.\n- Thêm bảng chào mừng, nhật ký phiên bản và Nhật ký lỗi với sao chép, chia sẻ, xóa từng nhóm.",
 "useSpacing": true
 },
 {
@@ -245,10 +245,9 @@
 "class": "DepictionMarkdownView",
 "markdown": "### Phiên bản 7.0 (thử nghiệm)\n- Sửa lỗi ghi đè 2 uptime trên Trung tâm điều khiển\n- Sửa lỗi thêm ảnh/video nền Trung tâm điều khiển để tương thích chung với ControlCenter18\n- Sửa lỗi crash SpringBoard trên một số thiết bị\n- Thêm hiển thị dung lượng tối đa và chu kỳ sạc trong mục Tình trạng pin\n- Thêm tùy chỉnh vị trí lên xuống cho đồng hồ và ngày tháng trên Màn hình khóa\n- Thêm tùy chỉnh 3 danh mục sắp xếp trong cài đặt\n- Thêm thay đổi biểu tượng danh mục Tweaks ở trang chỉnh cài đặt\n- Thêm hỗ trợ trên iOS 17 trở lên với Dopamine 3 và Relaxin.",
 "useSpacing": true
-"class": "DepictionMarkdownView"
 },
 {
-"markdown": "#### Phiên bản 6.9\n- Thêm tuỳ chỉnh chuyển màu chữ thông báo\n- Cập nhật mục thông báo giao diện cài đặt\n- Sửa lỗi tuy chỉnh tiêu đê mô đun Tập trung trên Trung tâm điều khiển.",
+"markdown": "#### Phiên bản 6.9\n- Thêm tuỳ chỉnh chuyển màu chữ thông báo\n- Cập nhật mục thông báo giao diện cài đặt\n- Sửa lỗi tùy chỉnh tiêu đề mô-đun Tập trung trên Trung tâm điều khiển.",
 "useSpacing": true,
 "class": "DepictionMarkdownView"
 },
@@ -256,7 +255,7 @@
 "class": "DepictionSeparatorView"
 },
 {
-"markdown": "#### Phiên bản 6.8\n- Thêm hiệu ứng ảnh động trên Media Trung tâm điều khiển tương tự như CCMusic\n- Sửa lỗi nhấp nháy ảnh bìa khung phất nhạc khi chuyển bài hát trên Trung tâm điều khiển\n- Sửa lỗi trắng chủ đề chữ, biểu tượng trên stt chế độ sáng khi bật tính năng hiển thị thanh trạng thái ở da nhiệm.",
+"markdown": "#### Phiên bản 6.8\n- Thêm hiệu ứng ảnh động trên Media Trung tâm điều khiển tương tự như CCMusic\n- Sửa lỗi nhấp nháy ảnh bìa khung phát nhạc khi chuyển bài hát trên Trung tâm điều khiển\n- Sửa lỗi trắng chữ và biểu tượng trên thanh trạng thái ở chế độ sáng khi bật tính năng hiển thị thanh trạng thái ở đa nhiệm.",
 "useSpacing": true,
 "class": "DepictionMarkdownView"
 },
@@ -264,7 +263,7 @@
 "class": "DepictionSeparatorView"
 },
 {
-"markdown": "#### Phiên bản 6.7\n- Sửa 1 số lỗi và cối ưu hiệu năng\n- Thêm hiển thị ảnh bìa Album đang phát dạng tròn tự động xoay trên Media Trung tâm diều khiển\n- Bổ sung ngôn ngũ Tiếng Anh bị thiếu và hỗ trợ thêm ngôn ngữ Tiếng Trung và Tiếng Ả Rập.",
+"markdown": "#### Phiên bản 6.7\n- Sửa 1 số lỗi và tối ưu hiệu năng\n- Thêm hiển thị ảnh bìa Album đang phát dạng tròn tự động xoay trên Media Trung tâm điều khiển\n- Bổ sung ngôn ngữ Tiếng Anh bị thiếu và hỗ trợ thêm ngôn ngữ Tiếng Trung và Tiếng Ả Rập.",
 "useSpacing": true,
 "class": "DepictionMarkdownView"
 },
@@ -272,7 +271,7 @@
 "class": "DepictionSeparatorView"
 },
 {
-"markdown": "#### Phiên bản 6.6\n- Thêm tụ đông đổi mau Trình phát nhạc trên Màn hình khoá và Trung tâm đièu khiẻn theo màu của Ảnh bìa Album đang phát\n- Thêm tụ động bật Chế độ tiết kiệm Pin khi tắt máy hoặc tắt vai giây sau khi mở khoá vào Màn hình chính",
+"markdown": "#### Phiên bản 6.6\n- Thêm tự động đổi màu Trình phát nhạc trên Màn hình khoá và Trung tâm điều khiển theo màu của Ảnh bìa Album đang phát\n- Thêm tự động bật Chế độ tiết kiệm Pin khi tắt máy hoặc tắt vài giây sau khi mở khoá vào Màn hình chính",
 "useSpacing": true,
 "class": "DepictionMarkdownView"
 },
@@ -280,7 +279,7 @@
 "class": "DepictionSeparatorView"
 },
 {
-"markdown": "#### Phiên bản 6.5\n- Thay dổi giao diện bang thông số Info Panel\n- Sửa lỗi ẩn nền Dock không hoạt động khi bật chung tính năng FloatingDock nổi.\n- Sửa lỗi tình trạng crash ngầm safemode khi vuốt xuống đa nhiệm để đóng nhanh các ứng dụng.",
+"markdown": "#### Phiên bản 6.5\n- Thay đổi giao diện bảng thông số Info Panel\n- Sửa lỗi ẩn nền Dock không hoạt động khi bật chung tính năng Floating Dock nổi.\n- Sửa lỗi tình trạng crash ngầm vào Safe Mode khi vuốt xuống đa nhiệm để đóng nhanh các ứng dụng.",
 "useSpacing": true,
 "class": "DepictionMarkdownView"
 },
@@ -432,7 +431,7 @@
 "class":"DepictionSeparatorView"
 },
 {
-"markdown":"### Phiên bản 4.7\n- Thêm tự động bật/tắt chế độ nguồn điện thấp khi không sạc hoặc đang sạc.\n- Thêm ẩn nền biểu tượng thư mục Màn hình chính.\n- Sửa lỗi Safemode trên một số thiết bị.",
+"markdown":"### Phiên bản 4.7\n- Thêm tự động bật/tắt chế độ nguồn điện thấp khi không sạc hoặc đang sạc.\n- Thêm ẩn nền biểu tượng thư mục Màn hình chính.\n- Sửa lỗi Safe Mode trên một số thiết bị.",
 "useSpacing":true,
 "class":"DepictionMarkdownView"
 },
@@ -472,7 +471,7 @@
 "class":"DepictionSeparatorView"
 },
 {
-"markdown":"### Phiên bản 4.2\n- Thêm chia sẻ Wi-Fi đã kết nối bằng mã QR.\n- Thêm hiển thị mật khẩu Wi-Fi & sao chép.\n- Thêm chế độ PIP video trong ứng dụng Ảnh.\n- Thêm xáo trộn ngẫu nhiên bàn phím mật mã.\n- Thêm ẩn chữ \"Vuốt lên để mở\" dưới đáy Màn hình khoá.\n- Sửa lỗi Safemode trên một số thiết bị A11 trở xuống.",
+"markdown":"### Phiên bản 4.2\n- Thêm chia sẻ Wi-Fi đã kết nối bằng mã QR.\n- Thêm hiển thị mật khẩu Wi-Fi & sao chép.\n- Thêm chế độ PiP video trong ứng dụng Ảnh.\n- Thêm xáo trộn ngẫu nhiên bàn phím mật mã.\n- Thêm ẩn chữ \"Vuốt lên để mở\" dưới đáy Màn hình khoá.\n- Sửa lỗi Safe Mode trên một số thiết bị A11 trở xuống.",
 "useSpacing":true,
 "class":"DepictionMarkdownView"
 },
@@ -576,7 +575,7 @@
 "class":"DepictionSeparatorView"
 },
 {
-"markdown":"### Phiên bản 1.9\n- Thêm tuỳ chỉnh vị trí hiển thị thời gian & ngày tháng trên Màn hình khoá.\n- Thêm ẩn nhãn thời gian trên Màn hình khoá.\n- Thêm ẩn ngày tháng trên Màn hình khoá.\n- Thêm ẩn chỉ báo pin khi sạc trên Màn hình khoá.",
+"markdown":"### Phiên bản 2.9\n- Thêm tuỳ chỉnh vị trí hiển thị thời gian & ngày tháng trên Màn hình khoá.\n- Thêm ẩn nhãn thời gian trên Màn hình khoá.\n- Thêm ẩn ngày tháng trên Màn hình khoá.\n- Thêm ẩn chỉ báo pin khi sạc trên Màn hình khoá.",
 "useSpacing":true,
 "class":"DepictionMarkdownView"
 },
@@ -640,7 +639,7 @@
 "class":"DepictionSeparatorView"
 },
 {
-"markdown":"### Phiên bản 2.1\n- Thêm nút từ chối cuộc gọi đến trên Màn hình khoá.\n- Thêm hiện biểu tượng tắt tiếng trên thanh trạng thái.\n- Thêm ẩn số seri trong mục Giới thiệu.\n- Thêm ẩn mục thông báo tiếp xúc.",
+"markdown":"### Phiên bản 2.1\n- Thêm nút từ chối cuộc gọi đến trên Màn hình khoá.\n- Thêm hiện biểu tượng tắt tiếng trên thanh trạng thái.\n- Thêm ẩn số sê-ri trong mục Giới thiệu.\n- Thêm ẩn mục thông báo tiếp xúc.",
 "useSpacing":true,
 "class":"DepictionMarkdownView"
 },
