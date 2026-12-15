@@ -487,6 +487,51 @@ Icon: https://k37ios.pages.dev/assets/ClockTimeFont.png
 Name: ClockTimeFont
 Sileodepiction: https://k37ios.pages.dev/info/sileodepictions/ClockTimeFont.json
 
+Package: com.kitsudo.debsnb
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: Kitsudo
+Installed-Size: 1348
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.kitsudo.knbdebsave
+Replaces: com.kitsudo.knbdebsave
+Filename: ./debs/com.kitsudo.debsnb_1.0.0_iphoneos-arm64e.deb
+Size: 222356
+MD5sum: abdeef27f54a3e8e2a62e0309a6bfbbf
+SHA1: 71c703d5c6387add86ce8254de18ee2a2fb75689
+SHA256: 4b8e9bf2441d667d2db33263547a7fd2d31b031c20fce5da7fbf240eb41cac55
+Section: Tweaks
+Homepage: https://k37ios.pages.dev
+Description: Lưu tệp DEB hoặc sao chép URL khi tải gói bằng Sileo và Zebra.
+Author: Kitsudo
+Depiction: https://k37ios.pages.dev/info/depictions/DebsNB.html
+Icon: https://k37ios.pages.dev/assets/DebsNB.png
+Name: DebsNB
+Sileodepiction: https://k37ios.pages.dev/info/sileodepictions/DebsNB.json
+
+Package: com.kitsudo.debsnb
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: Kitsudo
+Installed-Size: 1348
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.kitsudo.knbdebsave
+Replaces: com.kitsudo.knbdebsave
+Filename: ./debs/com.kitsudo.debsnb_1.0.0_iphoneos-arm64.deb
+Size: 221944
+MD5sum: 523ae78cb4063a3b06330f44596f368b
+SHA1: 8145ed842135c2a3e71252680d767ff54e7b7c65
+SHA256: 85c7d3c8e5826da71b38104297a4dc8ac30eeb6525eb7b449995d8270b8d8f8a
+Section: Tweaks
+Homepage: https://k37ios.pages.dev
+Description: Lưu tệp DEB hoặc sao chép URL khi tải gói bằng Sileo và Zebra.
+Author: Kitsudo
+Depiction: https://k37ios.pages.dev/info/depictions/DebsNB.html
+Icon: https://k37ios.pages.dev/assets/DebsNB.png
+Name: DebsNB
+Sileodepiction: https://k37ios.pages.dev/info/sileodepictions/DebsNB.json
+
 Package: com.kitsudo.kinewall
 Version: 1.1.0
 Architecture: iphoneos-arm64e
