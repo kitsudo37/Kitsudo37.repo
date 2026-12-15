@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>DebsNB · K37 Repo</title>
     <style>
-        :root { --tint: #4facfe; --bg: #f2f2f7; --card: #ffffff; --text: #000000; --sub: #8e8e93; --sep: #c6c6c8; }
+        :root { --tint: #7053E3; --bg: #f2f2f7; --card: #ffffff; --text: #000000; --sub: #8e8e93; --sep: #c6c6c8; }
         @media (prefers-color-scheme: dark) {
             :root { --bg: #000000; --card: #1c1c1e; --text: #ffffff; --sub: #8e8e93; --sep: #38383a; }
         }
@@ -52,6 +52,7 @@
         <button class="tab" onclick="showTab('tab1')">Nhật Ký Cập Nhật</button>
     </div>
     <div id="tab0" class="content active">
+        <a class="btn-table" id="groupLink"></a>
         <div id="tweakTitle" class="title"></div>
         <div id="description" class="box"></div>
         <div class="title">Ảnh màn hình</div>
@@ -120,6 +121,10 @@
 
             document.getElementById('headerImage').src = data.headerImage;
             const views = data.tabs[0].views;
+            const group = views.find(v => v.class === 'DepictionButtonView');
+            const link = document.getElementById('groupLink');
+            link.href = group.action;
+            link.textContent = group.text;
             
             let mdView = views.find(v => v.class === "DepictionMarkdownView");
             let mdContent = mdView ? mdView.markdown : "";

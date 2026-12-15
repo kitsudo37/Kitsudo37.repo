@@ -1,7 +1,7 @@
 {
 "minVersion": "0.1",
 "headerImage": "https://k37ios.pages.dev/banner/DebsNB.png",
-"tintColor": "#4facfe",
+"tintColor": "#7053E3",
 "class": "DepictionTabView",
 "tabs": [
 {
@@ -14,7 +14,7 @@
 },
 {
 "class": "DepictionButtonView",
-"text": "Tham gia nhóm chat Telegram",
+"text": "Tham gia nhóm K37•JTISVN",
 "action": "https://t.me/jtisvietnamrepo",
 "openExternal": true
 },
@@ -23,7 +23,7 @@
 "spacing": 16
 },
 {
-"markdown": "## DebsNB\nLưu tệp DEB từ Sileo và Zebra để chia sẻ hoặc cài lại đúng phiên bản bạn cần.\n\nKhi cài mới, các công tắc đều tắt. Vào Cài đặt → DebsNB và chọn “Bật DebsNB” để bắt đầu.\n\n- Bật “Tự động lưu DEB” để giữ bản sao mỗi khi tải gói. Nếu tắt, bạn có thể chọn tải tệp, sao chép URL khi có liên kết hoặc bỏ qua.\n- Bật tải bù để tìm đúng phiên bản vừa cài trong bộ nhớ đệm hoặc nguồn APT nếu chưa lưu được tệp.\n- Chọn số phiên bản muốn giữ cho mỗi gói. Bạn có thể sao lưu bản cũ trước khi cập nhật nếu tệp còn trong bộ nhớ đệm.\n- Bật tùy chọn vuốt trái, sau đó vuốt trái trên gói trong Sileo và chạm “Tải Deb” để chọn phiên bản hoặc xem gói phụ thuộc.\n- Vào “Tệp DEB đã lưu” để tìm, chia sẻ hoặc xóa nhiều tệp. Chạm một tệp → “Cài lại phiên bản này” rồi xác nhận trong Sileo hoặc Zebra.\n\nMở thư mục sau trong Filza để xem các tệp đã lưu.\n/var/mobile/Documents/DebsNB/\n\nNexusBoard 7.1-4 đã tích hợp DebsNB. Nếu đang dùng phiên bản này, hãy mở Cài đặt → NexusBoard → Sileo/Zebra. Hai gói không cài cùng lúc.",
+"markdown": "## DebsNB\nLưu tệp DEB từ Sileo và Zebra để chia sẻ hoặc cài lại đúng phiên bản bạn cần.\n\nKhi cài mới, các công tắc đều tắt. Vào Cài đặt → DebsNB và chọn “Bật DebsNB” để bắt đầu.\n\n- Bật “Tự động lưu DEB” để giữ bản sao mỗi khi tải gói. Nếu tắt, bạn có thể chọn tải tệp, sao chép URL khi có liên kết hoặc bỏ qua.\n- Bật tải bù để tìm đúng phiên bản vừa cài trong bộ nhớ đệm hoặc nguồn APT nếu chưa lưu được tệp.\n- Chọn số phiên bản muốn giữ cho mỗi gói. Bạn có thể sao lưu bản cũ trước khi cập nhật nếu tệp còn trong bộ nhớ đệm.\n- Bật tùy chọn vuốt trái, sau đó vuốt trái trên gói trong Sileo và chạm “Tải Deb” để chọn phiên bản hoặc xem gói phụ thuộc.\n- Vào “Tệp DEB đã lưu” để tìm, chia sẻ hoặc xóa nhiều tệp. Chạm một tệp → “Cài lại phiên bản này” rồi xác nhận trong Sileo hoặc Zebra.\n\nMở thư mục sau trong Filza để xem các tệp đã lưu.\n/var/mobile/Documents/DebsNB/",
 "useSpacing": true,
 "class": "DepictionMarkdownView"
 },
@@ -127,21 +127,21 @@
 "class": "DepictionTableButtonView",
 "title": "Xem mô tả",
 "action": "https://k37ios.pages.dev/info/depictions/DebsNB.html",
-"icon": "https://img.icons8.com/ios-filled/50/4facfe/document.png"
+"icon": "https://img.icons8.com/ios-filled/50/7053E3/document.png"
 },
 {
 "class": "DepictionTableButtonView",
 "title": "Liên hệ tôi",
 "action": "https://t.me/Kitsudo",
 "openExternal": 1,
-"icon": "https://img.icons8.com/ios-filled/50/4facfe/telegram-app.png"
+"icon": "https://img.icons8.com/ios-filled/50/7053E3/telegram-app.png"
 },
 {
 "class": "DepictionTableButtonView",
 "title": "Ủng hộ tôi",
 "action": "https://k37ios.pages.dev/info/depictions/donate.html",
 "openExternal": 1,
-"icon": "https://img.icons8.com/ios-filled/50/4facfe/hearts.png"
+"icon": "https://img.icons8.com/ios-filled/50/7053E3/hearts.png"
 },
 {
 "class": "DepictionSpacerView",
@@ -171,15 +171,7 @@
 "class": "DepictionStackView",
 "views": [
 {
-"markdown": "#### Phiên bản: 1.0.0\n- Ra mắt DebsNB độc lập với giao diện tiếng Việt, tiếng Anh, tiếng Trung giản thể và tiếng Ả Rập.\n- Thêm nút Sửa để chọn và xóa nhiều tệp trong kho.\n- Đặt lại cấu hình sẽ tắt mọi công tắc và bỏ giới hạn số bản giữ lại. Các tệp DEB và nhật ký tải xuống vẫn được giữ nguyên.",
-"useSpacing": true,
-"class": "DepictionMarkdownView"
-},
-{
-"class": "DepictionSeparatorView"
-},
-{
-"markdown": "#### Phiên bản: 0.1.7 (thử nghiệm)\n- Chọn Sileo hoặc Zebra để mở đúng phiên bản đã lưu khi cài lại. Tệp gốc vẫn nằm trong kho.",
+"markdown": "#### Phiên bản: 1.0.0\n- Phát hành lần đầu.",
 "useSpacing": true,
 "class": "DepictionMarkdownView"
 }
