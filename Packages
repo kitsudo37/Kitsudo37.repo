@@ -80,6 +80,46 @@ Icon: https://k37ios.pages.dev/assets/InfiniteMedia.png
 Name: InfiniteMedia
 Sileodepiction: https://k37ios.pages.dev/info/sileodepictions/InfiniteMedia.json
 
+Package: com.jtisvn.infinitemedia
+Version: 1.0.4
+Architecture: iphoneos-arm64e
+Maintainer: JTISVN Repo
+Installed-Size: 664
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: ./debs/com.jtisvn.infinitemedia_1.0.4_iphoneos-arm64e.deb
+Size: 106998
+MD5sum: 26dc65fe9972161bd40445e425ce6fd0
+SHA1: 02bdd83be5728c1ecc6a01cf3a930c99e13c82c0
+SHA256: c31a1adef763f54e5eef2ddde06532de10714308ac26b6c28aa7deb2a5be9246
+Section: Tweaks
+Homepage: https://jtisvn.github.io
+Description: Nâng cao trải nghiệm thư vuện Ảnh & Camera.
+Author: Kitsudo
+Depiction: http://jtisvn.github.io/depiction/InfiniteMedia.html
+Icon: https://k37ios.pages.dev/assets/InfiniteMedia.png
+Name: InfiniteMedia
+Sileodepiction: https://k37ios.pages.dev/info/sileodepictions/InfiniteMedia.json
+
+Package: com.jtisvn.infinitemedia
+Version: 1.0.4
+Architecture: iphoneos-arm64
+Maintainer: JTISVN Repo
+Installed-Size: 664
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: ./debs/com.jtisvn.infinitemedia_1.0.4_iphoneos-arm64.deb
+Size: 108892
+MD5sum: db89121f62365377e1c90c93a048a693
+SHA1: 81d96c8126d428a43f862d580cdd09c43652f790
+SHA256: 44d83f72d4ec9c4e33ce63a1484ec566ca57bcf348e3f0614b36dd7016197a1d
+Section: Tweaks
+Homepage: https://jtisvn.github.io
+Description: Nâng cao trải nghiệm thư vuện Ảnh & Camera.
+Author: Kitsudo
+Depiction: http://jtisvn.github.io/depiction/InfiniteMedia.html
+Icon: https://k37ios.pages.dev/assets/InfiniteMedia.png
+Name: InfiniteMedia
+Sileodepiction: https://k37ios.pages.dev/info/sileodepictions/InfiniteMedia.json
+
 Package: com.k37.axon
 Version: 1.6
 Architecture: iphoneos-arm64e

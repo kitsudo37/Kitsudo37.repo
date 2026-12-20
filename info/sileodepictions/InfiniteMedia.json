@@ -101,7 +101,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "27/07/2026",
+"text": "20/12/2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -119,7 +119,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "1.0.2",
+"text": "1.0.4",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -145,7 +145,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "15.x - 16.x",
+"text": "15.x - 17.x",
 "fontWeight": "semibold",
 "fontSize": 17,
 "usePadding": false
@@ -171,6 +171,14 @@
 {
 "tabname":"Nhật ký cập nhật",
 "views":[
+{
+"markdown": "#### Phiên bản 1.0.4\n- Thêm hỗ trợ iOS 17 trở lên\n- Sửa lỗi và thêm một số tính năng mới.",
+"useSpacing": true,
+"class": "DepictionMarkdownView"
+},
+{
+"class": "DepictionSeparatorView"
+},
 {
 "markdown": "#### Phiên bản 1.0.3\n- Loại bỏ gói phụ thuộc Legacy arm64e Support.",
 "useSpacing": true,
