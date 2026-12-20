@@ -2,7 +2,7 @@
 "minVersion": "0.1",
 "headerImage": "https://k37ios.pages.dev/banner/NexusBoard.png",
 "tintColor": "#9F9BFF",
-"version": "7.1-5",
+"version": "7.2",
 "tabs": [
 {
 "tabname":"Giới thiệu",
@@ -147,7 +147,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "19/12/2026",
+"text": "20/12/2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -165,7 +165,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "7.1-5",
+"text": "7.2",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -217,6 +217,11 @@
 {
 "tabname":"Nhật ký cập nhật",
 "views":[
+{
+"class": "DepictionMarkdownView",
+"markdown": "### Phiên bản 7.2\n- Thêm ẩn riêng tab Tìm kiếm, tab Cho bạn, Người & Địa điểm, album tự tạo và thanh Năm / Tháng / Ngày.\n- Thêm nút Chọn tất cả khi chọn ảnh và video trong Thư viện.\n- Thêm tùy chọn tắt vuốt lên xem thông tin ảnh. Vẫn có thể chạm nút ⓘ để xem.\n- Thêm xác thực bằng Face ID, Touch ID hoặc mật mã khi mở ứng dụng Ảnh hoặc quay lại từ nền.\n- Thêm tắt tiếng khi quay video trong Camera.\n- Thêm Chặn mở và Cho phép mở vào menu khi nhấn giữ ứng dụng hoặc thư mục trên Màn hình chính.",
+"useSpacing": true
+},
 {
 "class": "DepictionMarkdownView",
 "markdown": "### Phiên bản 7.1-5\n- Sửa lỗi một số tính năng không hoạt động trên iOS 17.\n- Cải thiện tính năng ẩn trang Hôm nay khi vuốt nhanh giữa các trang.\n- Sửa lỗi chữ trên thanh trạng thái chồng lên thông báo và Dynamic Island.\n- Giảm độ trễ khi ẩn và hiện thông tin trên thanh trạng thái lúc mở và đóng Trung tâm điều khiển.\n- Bổ sung bản dịch còn thiếu và thêm tiếng Nhật, Hàn, Đức, Tây Ban Nha, Indonesia và Nga.\n- Thêm tùy chọn ẩn biểu tượng Tập trung trên thanh trạng thái mà không tắt chế độ Tập trung.\n- Thêm mức sử dụng CPU và dung lượng RAM trống trên thanh trạng thái.\n- Thêm mục Giao diện hiển thị để chỉnh riêng màu nền, màu chữ, độ trong suốt và bo góc cho lịch, tốc độ mạng, thông số pin, thời tiết và CPU & RAM.\n- Tùy chỉnh chiều rộng, chiều cao hoặc tự động điều chỉnh kích thước.\n- Thêm tùy chọn tìm vị trí hiện tại hoặc tìm thành phố. Có thể hiện địa điểm kèm nhiệt độ, tình trạng thời tiết hoặc cả hai, và ẩn dấu phân cách.\n- Thêm tùy chọn tắt hiệu ứng biểu tượng bay vào Màn hình chính.\n- Tối ưu lưu và khôi phục bố cục ứng dụng, giữ nguyên bản sao lưu cũ.\n- Thêm tùy chọn ẩn thanh cuộn dọc trong Cài đặt.\n- Thêm danh sách ứng dụng loại trừ khi đóng tất cả ứng dụng.\n- Thêm 4 chế độ khi tắt xem trước ảnh chụp màn hình gồm Hoàn toàn, Giữ tiếng, Rung nhẹ và Nháy sáng.\n- Tự động bật Không làm phiền khi bắt đầu ghi màn hình và tắt khi kết thúc nếu NexusBoard đã bật chế độ này.\n- Khi thiết bị đang khóa, thông báo mới không làm sáng màn hình. Âm thanh và rung vẫn theo cài đặt hiện có.",
