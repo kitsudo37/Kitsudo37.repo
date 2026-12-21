@@ -84,16 +84,16 @@ Package: com.jtisvn.infinitemedia
 Version: 1.0.4
 Architecture: iphoneos-arm64e
 Maintainer: JTISVN Repo
-Installed-Size: 664
+Installed-Size: 1200
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Filename: ./debs/com.jtisvn.infinitemedia_1.0.4_iphoneos-arm64e.deb
-Size: 106998
-MD5sum: 26dc65fe9972161bd40445e425ce6fd0
-SHA1: 02bdd83be5728c1ecc6a01cf3a930c99e13c82c0
-SHA256: c31a1adef763f54e5eef2ddde06532de10714308ac26b6c28aa7deb2a5be9246
+Size: 507954
+MD5sum: e17e353b61e82ef657d395105f437c61
+SHA1: 29bc081682d5f59284a192a92bf81eed1b871dd5
+SHA256: 497f0a6f49a9d0e0bdfb77391bede97fb67b769930234c0aca359ca00ec6e598
 Section: Tweaks
 Homepage: https://jtisvn.github.io
-Description: Nâng cao trải nghiệm thư vuện Ảnh & Camera.
+Description: Tùy chỉnh Thư viện Ảnh, Camera và tính năng chụp màn hình.
 Author: Kitsudo
 Depiction: http://jtisvn.github.io/depiction/InfiniteMedia.html
 Icon: https://k37ios.pages.dev/assets/InfiniteMedia.png
@@ -104,16 +104,16 @@ Package: com.jtisvn.infinitemedia
 Version: 1.0.4
 Architecture: iphoneos-arm64
 Maintainer: JTISVN Repo
-Installed-Size: 664
+Installed-Size: 1232
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Filename: ./debs/com.jtisvn.infinitemedia_1.0.4_iphoneos-arm64.deb
-Size: 108892
-MD5sum: db89121f62365377e1c90c93a048a693
-SHA1: 81d96c8126d428a43f862d580cdd09c43652f790
-SHA256: 44d83f72d4ec9c4e33ce63a1484ec566ca57bcf348e3f0614b36dd7016197a1d
+Size: 509576
+MD5sum: 1e7c14c828fa5b46420ed9105d3b43c6
+SHA1: eff57f2e983d473ea75cdb2d6c4bf8640c2ba66f
+SHA256: a3da8ed3fc3c65373c31d33ada81d0e4e1c34e6d46778dc81fd95d40919234be
 Section: Tweaks
 Homepage: https://jtisvn.github.io
-Description: Nâng cao trải nghiệm thư vuện Ảnh & Camera.
+Description: Tùy chỉnh Thư viện Ảnh, Camera và tính năng chụp màn hình.
 Author: Kitsudo
 Depiction: http://jtisvn.github.io/depiction/InfiniteMedia.html
 Icon: https://k37ios.pages.dev/assets/InfiniteMedia.png
