@@ -2,7 +2,7 @@
 "minVersion": "0.1",
 "headerImage": "https://k37ios.pages.dev/banner/NexusBoard.png",
 "tintColor": "#9F9BFF",
-"version": "7.2",
+"version": "7.3",
 "tabs": [
 {
 "tabname":"Giới thiệu",
@@ -147,7 +147,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "20/12/2026",
+"text": "22/12/2026",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -165,7 +165,7 @@
 },
 {
 "class": "DepictionLabelView",
-"text": "7.2",
+"text": "7.3",
 "fontWeight": "semibold",
 "fontSize": 16,
 "usePadding": false
@@ -217,6 +217,11 @@
 {
 "tabname":"Nhật ký cập nhật",
 "views":[
+{
+"class": "DepictionMarkdownView",
+"markdown": "### Phiên bản 7.3\n- Thêm tùy chọn dọn bộ nhớ đệm cho từng ứng dụng qua 3D Touch và dọn hàng loạt qua tác vụ\n- Thêm tùy chỉnh cử chỉ với nhiều tác vụ khác nhau.",
+"useSpacing": true
+},
 {
 "class": "DepictionMarkdownView",
 "markdown": "### Phiên bản 7.2\n- Thêm ẩn riêng tab Tìm kiếm, tab Cho bạn, Người & Địa điểm, album tự tạo và thanh Năm / Tháng / Ngày.\n- Thêm nút Chọn tất cả khi chọn ảnh và video trong Thư viện.\n- Thêm tùy chọn tắt vuốt lên xem thông tin ảnh. Vẫn có thể chạm nút ⓘ để xem.\n- Thêm xác thực bằng Face ID, Touch ID hoặc mật mã khi mở ứng dụng Ảnh hoặc quay lại từ nền.\n- Thêm tắt tiếng khi quay video trong Camera.\n- Thêm Chặn mở và Cho phép mở vào menu khi nhấn giữ ứng dụng hoặc thư mục trên Màn hình chính.",
