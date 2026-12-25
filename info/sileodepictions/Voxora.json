@@ -1,0 +1,177 @@
+{
+  "minVersion": "0.1",
+  "headerImage": "https://k37ios.pages.dev/banner/Voxora.png",
+  "tintColor": "#5E53C6",
+  "class": "DepictionTabView",
+  "tabs": [
+    {
+      "tabname": "Giới Thiệu",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        },
+        {
+          "class": "DepictionButtonView",
+          "text": "Tham gia nhóm K37•JTISVN",
+          "action": "https://t.me/jtisvietnamrepo",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "markdown": "## Voxora\n\nChạm vào nút sóng âm ngay trên màn hình cuộc gọi để đổi giọng, chỉnh cao độ hoặc tạm tắt hiệu ứng.\n\n### Đổi giọng trực tiếp\n\n- **Chọn giọng → Hiệu ứng** có 8 lựa chọn gồm Trầm sâu, Trầm ấm, Nguyên bản, Trong cao, Sóc nhỏ, Nữ ấm, Nữ dịu và Nữ sáng.\n- Chạm một trong 5 mức cao độ có sẵn hoặc kéo thanh trượt từ **0,10× đến 3,00×**. Chọn **Nguyên bản** để trở về giọng thật.\n- Kéo nút nổi đến vị trí thuận tay hoặc cố định ở đầu hay cuối màn hình.\n\n### Đọc lại bằng giọng iOS\n\nTrong **Cài đặt → Voxora → Giọng Siri**, bật **Sử dụng giọng Siri** và **Kích hoạt**. Chạm **Chọn giọng** để tìm và nghe thử các giọng hệ thống có trên thiết bị.\n\n- **Nhập lời để phát** cho phép gõ một câu để Voxora đọc trong cuộc gọi.\n- **Bắt đầu đọc lại** dùng tính năng nhận dạng lời nói ngoại tuyến trên thiết bị hỗ trợ. Giữ trang Voxora mở trong lúc sử dụng. Có thể bật hiển thị lời đã nhận dạng.\n- Khi đang gọi, mở **Chọn giọng → Giọng iOS** trên bảng nổi để đổi giọng đọc mà không phát mẫu.\n\n### Cách sử dụng\n\nSau lần cài đầu tiên, khởi động lại không gian người dùng (Userspace Reboot). Vào **Cài đặt → Voxora**, bật công tắc chính và **Nút nổi khi gọi**.\n\nNgoài cuộc gọi, nhấn đồng thời hai phím âm lượng để bật hoặc tắt hiệu ứng nếu đã bật phím tắt này. Cài CCSupport để thêm nút Voxora vào Trung tâm điều khiển.\n\nKhả năng đổi giọng và đọc lại phụ thuộc vào thiết bị và ứng dụng gọi.",
+          "useSpacing": true,
+          "class": "DepictionMarkdownView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Ảnh minh họa",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 8,
+          "itemSize": "{200, 300}",
+          "screenshots": [
+            {
+              "url": "https://k37ios.pages.dev/info/Screenshots/Voxora/1.png",
+              "accessibilityText": "Bảng nổi trong cuộc gọi với nút Chọn giọng, năm mức cao độ và công tắc Siri."
+            },
+            {
+              "url": "https://k37ios.pages.dev/info/Screenshots/Voxora/2.png",
+              "accessibilityText": "Danh sách tám hiệu ứng giọng nói với Nữ dịu đang được chọn ở mức 1,62×."
+            },
+            {
+              "url": "https://k37ios.pages.dev/info/Screenshots/Voxora/3.png",
+              "accessibilityText": "Mục Cao độ trong Cài đặt với thanh trượt Chỉnh tay ở mức 1,75×."
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Thông Tin"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Tác giả",
+          "text": "Kitsudo"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Phiên bản",
+          "text": "1.0.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Thể loại",
+          "text": "Tweaks"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Ngôn ngữ",
+          "text": "Tiếng Việt, tiếng Anh"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Kích thước",
+          "text": "105 KB"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Tương thích",
+          "text": "iOS 15.0 trở lên"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Xem mô tả",
+          "action": "https://k37ios.pages.dev/info/depictions/Voxora.html",
+          "icon": "https://img.icons8.com/ios-filled/50/5E53C6/document.png"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Liên hệ tôi",
+          "action": "https://t.me/Kitsudo",
+          "openExternal": 1,
+          "icon": "https://img.icons8.com/ios-filled/50/5E53C6/telegram-app.png"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Ủng hộ tôi",
+          "action": "https://k37ios.pages.dev/info/depictions/donate.html",
+          "openExternal": 1,
+          "icon": "https://img.icons8.com/ios-filled/50/5E53C6/hearts.png"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 24
+        },
+        {
+          "class": "DepictionImageView",
+          "URL": "https://k37ios.pages.dev/CydiaIcon.png",
+          "width": 40,
+          "height": 40,
+          "alignment": 1,
+          "cornerRadius": 8
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "<div style='text-align: center; color: #888; font-size: 11px; margin-top: 5px;'>Được tạo bởi ❤️ K37 Repo </div>",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        }
+      ]
+    },
+    {
+      "tabname": "Nhật Ký Cập Nhật",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "markdown": "#### Phiên bản 1.0.0\n\nPhát hành lần đầu.\n\n- Thêm 8 hiệu ứng giọng nói và thanh trượt chỉnh cao độ.\n- Chọn hiệu ứng hoặc giọng iOS ngay trên bảng nổi khi gọi.\n- Hỗ trợ nhập lời để phát và đọc lại lời nói trên thiết bị tương thích.\n- Bật hoặc tắt hiệu ứng bằng phím âm lượng và Trung tâm điều khiển.",
+          "useSpacing": true,
+          "class": "DepictionMarkdownView"
+        }
+      ]
+    }
+  ]
+}
