@@ -2459,3 +2459,47 @@ Icon: https://k37ios.pages.dev/assets/TikTokAutoSwipe.png
 Name: TikTok AutoSwipe
 Sileodepiction: https://k37ios.pages.dev/info/sileodepictions/TikTokAutoSwipe.json
 
+Package: com.kitsudo.voxora
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: Kitsudo
+Installed-Size: 912
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, uikittools
+Recommends: com.opa334.ccsupport
+Conflicts: com.bvn.ghostboard.rl, com.bvn.ghostboard
+Filename: ./debs/com.kitsudo.voxora_1.0.0_iphoneos-arm64.deb
+Size: 103964
+MD5sum: a19115ddd350ff190b037da4641f5579
+SHA1: b60e6bec3c9d329363f0a6f4fbfab8679078f2fe
+SHA256: e9293e31be75e60180ed86906f0dedf5fddaa2041f69d4f994925d690bfe387b
+Section: Tweaks
+Homepage: https://k37ios.pages.dev
+Description: Live pitch effects, a floating mixer and system voices in Settings.
+Author: Kitsudo
+Depiction: https://k37ios.pages.dev/info/depictions/Voxora.html
+Icon: https://k37ios.pages.dev/assets/Voxora.png
+Name: Voxora
+Sileodepiction: https://k37ios.pages.dev/info/sileodepictions/Voxora.json
+
+Package: com.kitsudo.voxora
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: Kitsudo
+Installed-Size: 912
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, uikittools
+Recommends: com.opa334.ccsupport
+Conflicts: com.bvn.ghostboard.rl, com.bvn.ghostboard
+Filename: ./debs/com.kitsudo.voxora_1.0.0_iphoneos-arm64e.deb
+Size: 103884
+MD5sum: 0cdbd99ef989f8511dde1c16da07a864
+SHA1: 97f3d6c07b8a304aa779781f1e29f288b2888816
+SHA256: 838f54cd13890e506ce4439f70cdada6e6e65f569cb699a777b1dca6595e6e80
+Section: Tweaks
+Homepage: https://k37ios.pages.dev
+Description: Live pitch effects, a floating mixer and system voices in Settings.
+Author: Kitsudo
+Depiction: https://k37ios.pages.dev/info/depictions/Voxora.html
+Icon: https://k37ios.pages.dev/assets/Voxora.png
+Name: Voxora
+Sileodepiction: https://k37ios.pages.dev/info/sileodepictions/Voxora.json
+
